@@ -1,0 +1,22 @@
+<form class="ui stacked segment form" action="/userPhotoPoints/addPoint" method="POST" enctype="multipart/form-data">
+    <div class="three fields">
+        <div class="field">
+            <label>Point Number</label>
+            <input type="number" name="pointID" min="1" max="24" required title = "Enter the Point Number" placeholder="Please enter the point number (1-24)">
+        </div>
+
+        <div class="field">
+            <label>Date of Visit</label>
+            <input type="date" name="dateVisited" required title="What date you visited" placeholder="placeholder">
+        </div>
+
+        <div class="field">
+            <label>Image</label>
+            <input placeholder="Image" type="file" name="picture" required>
+        </div>
+
+    </div>
+
+    <button class="ui brown submit button">Add Point</button>
+
+</form>

@@ -1,0 +1,44 @@
+{{!-- Displays the about page and uses the info from app-store.js --}}
+
+{{> menu id="aboutPage"}}
+
+<section class="ui left aligned middle aligned segment" style="background-color: rgb(49, 89, 49);">
+    <h2>About the App</h2>
+
+    <p>About Section</p>
+
+    {{!-- Gets the information from the about array and uses it to fill in the required spaces --}}
+    {{#each about}}
+    <div class="ui centered card" style="background-color: rgb(61, 115, 61)">
+        <div class="image">
+            <img src="{{image}}">
+        </div>
+        <div class="content">
+            <i class="header"> {{fullName}} </i>
+            <div class="description">
+            Student No. - {{studentNumber}} at {{college}}
+        </div>
+        </div>
+    </div>
+    {{/each}}
+
+    <section class="margin">
+        <p>
+            This page is designed to show all of this years <a href="https://irishphotorally.ie/" target="_blank">Irish Photo Rally</a> points.
+        </p>
+        <p>
+            This year I will be using my 2008 Yamaha Dragstar 250CC to travel to these photo points. <br>
+            <span><img src="/pointPhotos/littleRed.JPG" class="ui medium centered image"></span>
+        </p>
+        
+        <p>
+            The Irish Photo Rally is a challenge to travel the country and collect 24 pictures of all the different points, which can be a monument, buildings, or an art display. For example point 13 is a statue of a cow made from recycled cans.
+            <br><br>
+            For collecting a certain amount of points, you get a different pin. For 12, you get a bronze pin. You get a silver for getting 18, and to get a gold pin you need to collect all 24.
+        </p>
+
+        <p>
+            Over the last couple of years I've only managed to get a few of them, but never enough to get a pin. My goal for this year is to at least get a Bronze pin.
+        </p>
+    </section>
+</section>

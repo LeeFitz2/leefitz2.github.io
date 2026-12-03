@@ -1,0 +1,43 @@
+{
+  "userPhotoPoints": [
+    {
+      "pointID": "1",
+      "pointLocation": "[FILLER]",
+      "pointImage": "/pointMaps/p1_Map.png",
+      "dateVisited": "[DATE]",
+      "visited": true
+    },
+    {
+      "userID": "3ad52697-6d98-4d80-8273-084de55a86c0",
+      "id": "507c8480-33dd-4a50-a431-d153286e8788",
+      "pointID": "12",
+      "dateVisited": "2026-05-13",
+      "visited": true
+    },
+    {
+      "userID": "3ad52697-6d98-4d80-8273-084de55a86c0",
+      "id": "aceb5a86-9225-448c-a296-139e9fad8705",
+      "pointID": "14",
+      "dateVisited": "2026-05-20",
+      "visited": true
+    },
+    {
+      "userID": "a298209a-6ba3-4445-9da4-5f7ccfc484c9",
+      "id": "1650ad4f-6645-4ea4-898c-32e418298972",
+      "pointID": "1",
+      "dateVisited": "2026-05-01",
+      "visited": true
+    },
+    {
+      "userID": "a298209a-6ba3-4445-9da4-5f7ccfc484c9",
+      "id": "8273ee41-18e0-46eb-83ee-9c0e5ced47af",
+      "pointID": "14",
+      "dateVisited": "2026-05-08",
+      "visited": true,
+      "picture": {
+        "url": "http://res.cloudinary.com/dkefdel7m/image/upload/v1777856645/ucxugnicamegrinekrel.png",
+        "public_id": "ucxugnicamegrinekrel"
+      }
+    }
+  ]
+}

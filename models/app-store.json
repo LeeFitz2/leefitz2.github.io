@@ -1,0 +1,14 @@
+{
+  "info": {
+    "appTitle": "Irish Photo Rally Point Manager",
+    "message": "Web App Development 1, Assignment 1. This app is going to be a collection of photo rally points collected for the Irish Photo Rally.",
+    
+    "creators": [
+        {
+          "name": "Lee FItzgerald",
+          "studentNumber": "20090004"
+        }
+    ],
+    "location": "Carlow/Waterford"
+  }
+}

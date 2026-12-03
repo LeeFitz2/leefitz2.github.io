@@ -1,0 +1,84 @@
+html {
+  box-sizing: border-box;
+  font-size: 16px;
+}
+
+*, *:before, *:after {
+  box-sizing: inherit;
+}
+
+body {
+  font-family: "Benton Sans", "Helvetica Neue", helvetica, arial, sans-serif;
+  margin: 2em;
+  background-color: lightgrey;
+  color: slategray;
+  background: url(/pointPhotos/WAW.jpg) top left / cover no-repeat fixed;
+}
+
+img {
+  border: solid black .2em;
+  border-radius: 1.5em;
+}
+
+.margin {
+  margin: 2em;
+}
+
+h2{
+  text-decoration: underline;
+  color: lightgray;
+}
+
+a:link {
+  color: #4fa9d6;
+}
+
+a:visited {
+  color: #a13131;
+}
+
+div.content {
+  color: lightgray;
+}
+
+a:hover {
+  color: #208355;
+  text-decoration: underline;
+}
+
+.colorChange {
+  color: lightgrey;
+}
+
+.name{
+  padding-top:22.5px;
+  padding-right:5px;
+  line-height:20px;
+  font-weight:bold;
+  text-transform:capitalize;
+}
+
+label {
+  color: lightgray;
+}
+
+form.ui.form,
+form.ui.stacked.segment.form,
+form.ui.stackable.menu {
+  background-color: #48602F !important;
+  color: lightgray !important;
+}
+
+form.ui.form .ui.header,
+form.ui.stacked.segment.form .ui.header {
+  color: lightgray !important;
+}
+
+.ui.menu {
+  background-color: rgb(49, 89, 49);
+}
+
+section.ui.left {
+  background-color: rgb(49, 89, 49);
+  color: lightgray;
+}

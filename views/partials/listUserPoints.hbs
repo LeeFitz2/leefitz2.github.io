@@ -1,0 +1,32 @@
+{{!-- What is displayed on each individual Point page using the information from rallyPoints.json, corresponding to it's index --}}
+
+{{!-- uses the point info found in pointsInfo.js and displays the required info where called --}}
+{{#with singleUserPoint}}
+<section>
+    
+    {{!-- <img src="{{picture.url}}" class="ui fluid image"> --}}
+    <span>
+        <img src="{{picture.url}}" class="ui medium centered image">
+    </span>
+
+    <h3 style="text-align: center">
+        Point Number {{pointID}}
+    </h3>
+
+    <p style="text-align: center">
+        Photo taken on {{formatDate dateVisited}}.
+    </p>
+
+    {{!-- <h3>Location History</h3>
+
+    <p class="ui left aligned segment" style="background-color: rgb(61, 115, 61);">
+        This point was visited on {{formatDate dateVisited}}.
+    </p>
+
+    <h3>
+        Map
+    </h3>
+
+    <p>Once I've taken my own picture, the map will appear here, while my photo will take the main spot.</p> --}}
+</section>
+{{/with}}

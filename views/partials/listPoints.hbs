@@ -1,0 +1,33 @@
+{{!-- What is displayed on each individual Point page using the information from rallyPoints.json, corresponding to it's index --}}
+
+{{!-- uses the point info found in pointsInfo.js and displays the required info where called --}}
+{{#with singlePoint}}
+<section>
+    <a href="{{mapLink}}" target="_blank"><img src="{{pointImage}}" class="ui fluid image"></a>
+
+    <h3>
+        Point Number {{pointName}}
+    </h3>
+
+    <p>
+        Point {{pointName}} is located at {{pointLocation}}.
+    </p>
+
+    <h3>Location History</h3>
+
+    <p class="ui left aligned segment" style="background-color: rgb(61, 115, 61);">
+        {{history}} <br> 
+        
+        {{!-- This if statement checks if there is a 'source' section in the points information and if so puts a link under the other text --}}
+        {{#if source}}
+        <a href="{{source}}" target="_blank">Source</a>
+        {{/if}}
+    </p>
+
+    <h3>
+        Map
+    </h3>
+
+    <p>Once I've taken my own picture, the map will appear here, while my photo will take the main spot.</p>
+</section>
+{{/with}}

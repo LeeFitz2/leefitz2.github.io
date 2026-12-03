@@ -1,0 +1,21 @@
+{{!-- Displays the nav bar for the website --}}
+
+<nav class="ui stackable menu" style="background-color: #605F2F">
+  
+  <header class="ui header item"> 
+    <a href="/start" style="color: lightgray;"> Home Page </a>
+  </header>
+  
+  <div class="right menu">
+    <a id="" class="item" style="color:lightgray" hre="#">{{fullname}}</a>
+    <a id="photoPoints" class="item" style="color: lightgray;" href="/photoPoints">Photo Points</a>
+    <a id="aboutPage" class="item" style="color: lightgray;" href="/aboutPage">About</a>
+    <a id="userPhotoPoints" class="item" style="color: lightgray"; href="/userPhotoPoints">User Photo Points</a>
+    <a id="logout" class="item" style="color: lightgray" href="/logout"> Log Out</a>
+  </div>
+  
+</nav>
+
+<script>
+ document.querySelector("#{{id}}").classList.add("active");
+</script>

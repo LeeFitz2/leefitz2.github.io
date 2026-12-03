@@ -1,0 +1,68 @@
+{{> menu id="userPhotoPoints"}}
+
+<section class="ui left aligned middle aligned segment" style="background-color: #48602F">
+    <h2> {{userName}}'s Photo Rally Points </h2>
+</section>
+
+<section class="ui left aligned middle aligned segment">
+
+    {{!-- <section style="background-color: blue">
+        <h2> {{userName}}'s Photo Rally Points </h2>
+    </section> --}}
+
+
+    <p> This years photo points </p>
+
+    <a href="https://irishphotorally.ie/downloads/IPR2026/IPR2026_Map_Point_Info.pdf" target="_blank"><img src="/IPR_Points.jpg" class="ui centered image"></a>
+
+    <br>
+    <br>
+
+    {{> addPoint}}
+
+    <br>
+    <br>
+</section>
+
+<section class="ui left aligned middle aligned segment" style="background-color: #2F6047">
+    <div class="ui cards">
+        
+        {{!-- {{#each photoPoints}} --}}
+        {{#each userPhotoPoints}}
+        {{#if visited}}
+        <div class="ui centered card" style="background-color: #60472F">
+
+            <div class="image">
+                <img src="{{picture.url}}">
+            </div>
+
+            <div class="content">
+                <div class="meta">
+                    <span class="date" style="color: slategray">Date Visited: {{formatDate dateVisited}}</span>
+                </div>
+                <div class="description" style="color: slategray">
+                    Point {{pointID}}.
+                </div>
+            </div>
+
+            <div class="extra content">
+                
+                <a href="/userPointsInfo/{{pointID}}">
+                <i class="info circle black icon"></i>Point Info</a>
+                
+                <br>
+                
+                <a href="/userPhotoPoints/removePoint/{{pointID}}">
+                    <i class = "ui trash black icon"></i> Delete Point
+                </a>
+                
+            </div>
+
+        </div>
+        {{/if}}
+        {{/each}}
+        {{!-- {{/each}} --}}
+
+    </div>
+
+</section>

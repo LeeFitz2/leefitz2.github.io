@@ -1,0 +1,53 @@
+{{> menu}}
+
+{{!-- Displays the start page from start.js --}}
+<section class="ui center aligned middle aligned segment" style="background-color: #48602F">
+  
+  <h2>Photo Rally 2026</h2>
+
+  <p>
+    A collection of photos for the Irish Photo Rally 
+  </p>
+
+  <img src="/photoRallyMap26.jpg" class="ui centered image">
+
+  <div class="ui three statistics" style="margin-top: 1em;">
+
+    {{!-- Uses the information in app-store.json to fill out the creator information --}}
+    {{#with info}}
+
+    <div class="statistic">
+      <div class="value">
+        <i class="user icon"></i>
+      </div>
+      <div class="label">
+        Created by: <br>
+        {{creators.0.name}} <br> {{creators.0.studentNumber}}
+      </div>
+    </div>
+
+    <div class="statistic">
+      <div class="value">
+        <i class="music icon"></i>
+      </div>
+      <div class="label">
+        App Title: <br>
+        {{appTitle}}
+      </div>
+    </div>
+
+    <div class="statistic">
+      <div class="value">
+        <i class="map pin icon"></i>
+      </div>
+      <div class="label">
+        Made in: <br>
+        {{location}}
+      </div>
+    </div>
+
+    {{/with}}
+
+  </div>
+
+</section>

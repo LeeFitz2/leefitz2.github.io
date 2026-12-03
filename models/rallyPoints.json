@@ -1,0 +1,260 @@
+{
+    "photoPoints": [
+        {
+            "pointName": "1",
+            "pointLocation": "Bridge of Tears, Co. Donegal",
+            "mapLink": "https://maps.app.goo.gl/q8G4gQ1HRfQaRJHX6",
+            "pointImage": "/pointMaps/p1_Map.png",
+            "photoTaken": "Not yet",
+            "date": "Not Visited yet.",
+            "history": "Prior to the introduction of railways and modern roads, the bridge was used on the main route to Derry. The port at Derry was used by emigrants leaving to start a new life in countries such as Australia, Canada, England, Brazil, Argentina, the United States, and New Zealand. The bridge was the spot that the emigrants' families would say goodbye. Due to the cost of travel, and the unlikeliness that the emigrants would return, their leaving was treated like a funeral. A small plaque is located near the bridge, with an Irish language passage that translates to 'Family and friends of the person leaving for foreign lands would come this far. Here was the separation. This is the Bridge of Tears'. The actual photo point is this plaque.",
+            "cardColor": "background-color: rgb(166, 42, 33)",
+            "source": "https://en.wikipedia.org/wiki/Bridge_of_Tears"
+        },
+        {
+            "pointName": "2",
+            "pointLocation": "Location",
+            "mapLink": "https://maps.app.goo.gl/PymjUz2qWK5Fu8ZU8",
+            "pointImage": "/pointMaps/p2_Map.png",
+            "photoTaken": "Not yet",
+            "date": "Not Visited Yet",
+            "history": "The Linen Memorial is a Northern Ireland conflict memorial dedicated to those who live with ongoing trauma and grief. This Troubles Memorial was unveiled on The Private Day of Reflection, 2007 in Northern Ireland on the summer solstice 21st June at a centre for peace and reconciliation: The Corrymeela Community, Ballycastle, Northern Ireland. The Troubles Northern Ireland memorial is a non-heirarchical list of hand-sewn names, from the years of The Troubles. ",
+            "cardColor": "background-color: rgb(166, 42, 33)",
+            "source": "https://www.linenmemorialcommunity.org/"
+        },
+        {
+            "pointName": "3",
+            "pointLocation": "Location",
+            "mapLink": "https://maps.app.goo.gl/9mw8D4DSwgouvzyj8",
+            "pointImage": "/pointMaps/p3_Map.png",
+            "photoTaken": "Not yet",
+            "date": "Not Visited Yet",
+            "history": "An old set of petrol pumps just outside of Moorfields in Antrim. Points like these are fun because it's a little local landmark which doesn't seem special, but shows some life that used to be around the area.",
+            "cardColor": "background-color: rgb(166, 42, 33)"
+        },
+        {
+            "pointName": "4",
+            "pointLocation": "Location",
+            "mapLink": "https://maps.app.goo.gl/2JHs76J6bci3SrXc6",
+            "pointImage": "/pointMaps/p4_Map.png",
+            "photoTaken": "Not yet",
+            "date": "Not Visited Yet",
+            "history": "Known locally as Pat Kearney's big stone Goward Dolmen is located in the townland of Goward west of Castlewellan off the Hilltown Road. It is the remains of a portal tomb dated to 2500- 2000 BC. The enormous granite capstone has slipped from its original position over a rectangular chamber which faces north-east. Stones beyond the entrance suggest a curving facade, allied to the court tomb tradition.",
+            "source": "https://discovernorthernireland.com/listing/goward-dolmen/71219101/",
+            "cardColor": "background-color: rgb(166, 42, 33)"
+        },
+        {
+            "pointName": "5",
+            "pointLocation": "Clontibret Memorial, Co. Monaghan",
+            "mapLink": "https://maps.app.goo.gl/oD2j7dSAhwvw7VM36",
+            "pointImage": "/pointMaps/p5_Map.png",
+            "photoTaken": "Not yet",
+            "date": "Not Visited Yet",
+            "history": "The Clontibret invasion was an incursion by Ulster loyalists into the small Monaghan village of Clontibret, in the Republic of Ireland, on 7 August 1986. After crossing the border the loyalists proceeded to vandalise many buildings in the village and attacked two police officers before being dispersed by the Garda Síochána. The incident occurred in the context of unionist opposition to the recently signed Anglo-Irish Agreement.",
+            "source": "https://en.wikipedia.org/wiki/Clontibret_invasion",
+            "cardColor": "background-color: rgb(166, 42, 33)"
+        },
+        {
+            "pointName": "6",
+            "pointLocation": "Location",
+            "mapLink": "https://maps.app.goo.gl/MkSDvzHg3D2m5LmR6",
+            "pointImage": "/pointMaps/p6_Map.png",
+            "photoTaken": "Not yet",
+            "date": "Not Visited Yet",
+            "history": "A tall clock tower in Drumquin, Co. Tyrone. It sits on the main street, just off bridge.",
+            "cardColor": "background-color: rgb(166, 42, 33)"
+        },
+        {
+            "pointName": "7",
+            "pointLocation": "Land War Memorial, Drumlish, Co. Longford",
+            "mapLink": "https://maps.app.goo.gl/DSzoZ4jq44dieMrM7",
+            "pointImage": "/pointMaps/p7_Map.png",
+            "photoTaken": "Not yet",
+            "date": "Not Visited Yet",
+            "history": "The Land War Memorial stands in the town of Drumlish as a commemoration of The Land War, which took place in the 1870s. At this memorial, you will learn of the events which led to The Land War and its outcomes. At the memorial, you will also learn the names of some of the local people involved in the Land League in the Drumlish-Ballinamuck area, many of whom were imprisoned as part of their involvement in The Land War.",
+            "source": "https://www.longford.ie/en/visit/explore-the-past/land-war-memorial-drumlish/",
+            "cardColor": "background-color: rgb(48, 80, 156)"
+        },
+        {
+            "pointName": "8",
+            "pointLocation": "Location",
+            "mapLink": "https://maps.app.goo.gl/QDLh6d8y86yajQ4KA",
+            "pointImage": "/pointMaps/p8_Map.png",
+            "photoTaken": "Not yet",
+            "date": "Not Visited Yet",
+            "history": "The 'Five Girls Memorial' is a memorial in Co. Meath dedicated to five girls who lost their lives in a bus crash in 2005 on the Navan to Kentstown Road. More info can be found from the source.",
+            "source": "https://www.independent.ie/regionals/meath/news/meath-community-remembers-five-girls-who-died-in-bus-crash-on-20th-anniversary-of-their-deaths/a827228972.html",
+            "cardColor": "background-color: rgb(48, 80, 156)"
+        },
+        {
+            "pointName": "9",
+            "pointLocation": "Location",
+            "pointImage": "/pointMaps/p9_Map.png",
+            "mapLink": "https://maps.app.goo.gl/NeHfYjzra8F5bFzZA",
+            "photoTaken": "Not yet",
+            "date": "Not Visited Yet",
+            "history": "A statue dedicated to Ernest Shackleton, the Antartic explorer who was born in Kildare. More information on Shackleton can be found from the source.",
+            "source": "https://www.ernestshackleton.net/#about",
+            "cardColor": "background-color: rgb(48, 80, 156)"
+        },
+        {
+            "pointName": "10",
+            "pointLocation": "Location",
+            "mapLink": "https://maps.app.goo.gl/kVE495ro3JEGDWYE9",
+            "pointImage": "/pointMaps/p10_Map.png",
+            "photoTaken": "Not yet",
+            "date": "Not Visited Yet",
+            "history": "A statue dedicated to William 'Billy' Micheal Byrne. He was a key figure in the United Irishmen in the years leading to the 1798 Rebellion against the British government.",
+            "source": "https://en.wikipedia.org/wiki/William_Michael_Byrne",
+            "cardColor": "background-color: rgb(48, 80, 156)"
+        },
+        {
+            "pointName": "11",
+            "pointLocation": "Location",
+            "mapLink": "https://maps.app.goo.gl/PN8demUuq7ouVZED8",
+            "pointImage": "/pointMaps/p11_Map.png",
+            "photoTaken": "Not yet",
+            "date": "Not Visited Yet",
+            "history": "One of the 'Storytelling Houses of Wexford'. These houses are used for storytelling nights across Wexford. This house in particular is the Bygone Days Storytelling House in Oulart, Co. Wexford. ",
+            "source": "https://www.independent.ie/regionals/wexford/enniscorthy-news/iconic-wexford-storytelling-house-celebrates-25-years-the-success-is-all-down-to-those-that-attend/a1521252140.html",
+            "cardColor": "background-color: rgb(48, 80, 156)"
+        },
+        {
+            "pointName": "12",
+            "pointLocation": "Location",
+            "mapLink": "https://maps.app.goo.gl/67nhVbRkJYzgzVxj6",
+            "pointImage": "/pointMaps/p12_Map.png",
+            "photoTaken": "Not yet",
+            "date": "Not Visited Yet",
+            "history": "A radio mast in Ballyoskill, Co. Kilkenny",
+            "cardColor": "background-color: rgb(48, 80, 156)"
+        },
+        {
+            "pointName": "13",
+            "pointLocation": "Location",
+            "mapLink": "https://maps.app.goo.gl/BpkcRhbEsP4aNvtr7",
+            "pointImage": "/pointMaps/p13_Map.png",
+            "photoTaken": "Not yet",
+            "date": "Not Visited Yet",
+            "history": "A statue of a cow made from old cans and bottles. I couldn't any information about the statue itself.",
+            "cardColor": "background-color: rgb(48, 80, 156)"
+        },
+        {
+            "pointName": "14",
+            "pointLocation": "Location",
+            "mapLink": "https://maps.app.goo.gl/BEKpGFBSGwQ4AV9YA",
+            "pointImage": "/pointMaps/p14_Map.png",
+            "photoTaken": "Not yet",
+            "date": "Not Visited Yet",
+            "history": "McCarthy's Pub is small pub near Cloonlaheen Co. Clare",
+            "cardColor": "background-color: rgb(245, 206, 32)"
+        },
+        {
+            "pointName": "15",
+            "pointLocation": "Location",
+            "mapLink": "https://maps.app.goo.gl/FNRDLC5Ebkm84FcK8",
+            "pointImage": "/pointMaps/p15_Map.png",
+            "photoTaken": "Not yet",
+            "date": "Not Visited Yet",
+            "history": "Nantenan Church is an old church in Nantenan Co. Limerick. According to Harry Gillard, a local historian, three different churches were built on the site since the 1500s",
+            "source": "https://cappaghasenseofplace.com/places-of-interest/nantenan-church-and-graveyard/",
+            "cardColor": "background-color: rgb(245, 206, 32)"
+        },
+        {
+            "pointName": "16",
+            "pointLocation": "Location",
+            "mapLink": "https://maps.app.goo.gl/z89FozkQb6viBav29",
+            "pointImage": "/pointMaps/p16_Map.png",
+            "photoTaken": "Not yet",
+            "history": "Helena Bertha Grace Rice was an Irish tennis player from the late 1800s. She is the only female player from Ireland to win the singles title at the 1890 Wimbledon Championships.",
+            "source": "https://www.rte.ie/brainstorm/2024/0627/1389610-meet-lena-rice-the-only-irish-woman-to-ever-triumph-at-wimbledon/",
+            "date": "Not Visited Yet",
+            "cardColor": "background-color: rgb(245, 206, 32)"
+        },
+        {
+            "pointName": "17",
+            "pointLocation": "Location",
+            "mapLink": "https://maps.app.goo.gl/Mwq7Mfz71H7AQ2mG9",
+            "pointImage": "/pointMaps/p17_Map.png",
+            "photoTaken": "Not yet",
+            "history": "I belive this point is a monument to the Irish National Land Leauge, which was a political organistaion from the late 19th century that organised tenant farmers in 'their resistance to exaction of landowners'.",
+            "source": "https://en.wikipedia.org/wiki/Irish_National_Land_League",
+            "date": "Not Visited Yet",
+            "cardColor": "background-color: rgb(245, 206, 32)"
+        },
+        {
+            "pointName": "18",
+            "pointLocation": "Location",
+            "mapLink": "https://maps.app.goo.gl/dg1eGkjBLMq9mJXb9",
+            "pointImage": "/pointMaps/p18_Map.png",
+            "photoTaken": "Not yet",
+            "date": "Not Visited Yet",
+            "history": "A bridge in Cullent, Co. Cork that crosses over the River Blackwater",
+            "cardColor": "background-color: rgb(245, 206, 32)"
+        },
+        {
+            "pointName": "19",
+            "pointLocation": "Location",
+            "mapLink": "https://maps.app.goo.gl/oysrhHX1nczqLWLj7",
+            "pointImage": "/pointMaps/p19_Map.png",
+            "photoTaken": "Not yet",
+            "date": "Not Visited Yet",
+            "history": "A pub and hostel called 'The Climbers Inn' near Kilorglin Co.Kerry.",
+            "source": "https://www.climbersinn.com/en/",
+            "cardColor": "background-color: rgb(245, 206, 32)"
+        },
+        {
+            "pointName": "20",
+            "pointLocation": "Location",
+            "mapLink": "https://maps.app.goo.gl/upbi1QAnTt99njRAA",
+            "pointImage": "/pointMaps/p20_Map.png",
+            "photoTaken": "Not yet",
+            "history": "A small lighthouse statue at the Rosemoney Pier in Inishgort, Co. Mayo",
+            "date": "Not Visited Yet",
+            "cardColor": "background-color: rgb(28, 153, 65)"
+        },
+        {
+            "pointName": "21",
+            "pointLocation": "Location",
+            "mapLink": "https://maps.app.goo.gl/8NnH1TxhZyM6neHU9",
+            "pointImage": "/pointMaps/p21_Map.png",
+            "photoTaken": "Not yet",
+            "date": "Not Visited Yet",
+            "history": "A memorial in Sligo Town that is depicts a family in despair trying to comfort one another. It was created by Niall Burton to make the 150th anniversary of the Famine",
+            "source": "https://www.discoverireland.ie/sligo/sligo-famine-family-memorial",
+            "cardColor": "background-color: rgb(28, 153, 65)"
+        },
+        {
+            "pointName": "22",
+            "pointLocation": "Location",
+            "mapLink": "https://maps.app.goo.gl/g9SPZYYB7y8T9idD8",
+            "pointImage": "/pointMaps/p22_Map.png",
+            "photoTaken": "Not yet",
+            "date": "Not Visited Yet",
+            "history": "A small plauge showing the site location of the old Dernasmallan Church, which was there between 1790 and 1833",
+            "cardColor": "background-color: rgb(28, 153, 65)"
+        },
+        {
+            "pointName": "23",
+            "pointLocation": "Location",
+            "mapLink": "https://maps.app.goo.gl/bE2uJ7pUat5cFY9H6",
+            "pointImage": "/pointMaps/p23_Map.png",
+            "photoTaken": "Not yet",
+            "date": "Not Visited Yet",
+            "history": "A plaque dedicated to Sean O Neachtain, a poet and teacher from east Roscommon",
+            "source": "https://www.dib.ie/biography/o-neachtain-sean-a6418",
+            "cardColor": "background-color: rgb(28, 153, 65)"
+        },
+        {
+            "pointName": "24",
+            "pointLocation": "Location",
+            "mapLink": "https://maps.app.goo.gl/C9hfmKTPvvGuGkY68",
+            "pointImage": "/pointMaps/p24_Map.png",
+            "photoTaken": "Not yet",
+            "date": "Not Visited Yet",
+            "history": "A monument to nine Galway fishermen who were killed by a floating German mine that washed ashore.",
+            "source": "https://thewildgeese.irish/profiles/blogs/tr-m-r-tragedy-of-1917",
+            "cardColor": "background-color: rgb(28, 153, 65)"
+        }
+    ]
+}

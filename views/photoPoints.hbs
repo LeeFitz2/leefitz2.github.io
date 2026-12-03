@@ -1,0 +1,47 @@
+{{> menu id="photoPoints"}}
+
+<section class="ui left aligned middle aligned segment" style="background-color: #48602F">
+    <h2>Irish Photo Rally Points</h2>
+</section>
+
+<section class="ui left aligned middle aligned segment" style="background-color: rgb(49, 89, 49);">
+
+    <p>This years photo points</p>
+
+    <a href="https://irishphotorally.ie/downloads/IPR2026/IPR2026_Map_Point_Info.pdf" target="_blank"><img src="/IPR_Points.jpg" class="ui centered image"></a>
+
+    <br><br>
+
+</section>
+<section class="ui left aligned middle aligned segment" style="background-color: #2F6047">    
+
+    <div class="ui cards">
+
+        {{!-- Creates a card for each point that links to it's individual page of information by going through the photoPoints array and using the information based on the index (pointName) --}}
+
+        {{#each photoPoints}}
+        <div class="ui centered card" style="{{cardColor}}">
+            <div class="image">
+                <img src="{{pointImage}}">
+            </div>
+            <div class="content">
+                <div class="meta" style="color: white">
+                    <span class="date">Date of visit: {{date}} </span>
+                </div>
+                <div class="description" style="color: white">
+                    Point {{pointName}} in {{pointLocation}}.
+                </div>
+            </div>
+            <div class="extra content" style="color: white">
+                <i>
+                    Have I been here yet? {{photoTaken}}
+                </i>
+                <br>
+                <a href="/pointInfo/{{pointName}}" style="color: white"><i class="info circle icon"></i>Point Info</a>
+            </div>
+        </div>
+        {{/each}}
+    </div>
+
+
+</section>

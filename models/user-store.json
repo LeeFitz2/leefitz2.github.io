@@ -1,0 +1,55 @@
+{
+  "users": [
+    {
+      "firstName": "homer",
+      "lastName": "simpson",
+      "bikeType": "Yamaha",
+      "email": "homer@simpson.com",
+      "password": "secret",
+      "id": "3ad52697-6d98-4d80-8273-084de55a86c0"
+    },
+    {
+      "firstName": "marge",
+      "lastName": "simpson",
+      "bikeType": "Vulcan",
+      "email": "marge@simpson.com",
+      "password": "secret",
+      "id": "2b6f0989-7b7f-4a38-ad26-aa06b922d751"
+    },
+    {
+      "firstName": "Lee",
+      "lastName": "Fitzgerald",
+      "email": "lee@fitz.com",
+      "password": "secret",
+      "id": "a298209a-6ba3-4445-9da4-5f7ccfc484c9"
+    },
+    {
+      "firstName": "John",
+      "lastName": "Test",
+      "email": "johntest@test.com",
+      "password": "secret",
+      "id": "fd76e41b-4192-44a8-858a-a02f02e42436"
+    },
+    {
+      "firstName": "Joe",
+      "lastName": "Bloggs",
+      "email": "johnbloggs@gmail.com",
+      "password": "secret",
+      "id": "3ac61fc4-c509-48c0-adc4-298b91eb9fa3"
+    },
+    {
+      "firstName": "a",
+      "lastName": "b",
+      "email": "ab@ab.com",
+      "password": "secret",
+      "id": "4a2a338b-c6a1-43ef-9001-88e564e5fe4f"
+    },
+    {
+      "firstName": "Brendan",
+      "lastName": "Fitzgerald",
+      "email": "bfitz@test.com",
+      "password": "secret",
+      "id": "e8eca052-d7b7-4552-81cb-3cc1858cf9d7"
+    }
+  ]
+}
